@@ -1,0 +1,7 @@
+{
+  "name": "tiktok-discord-bot",
+  "version": "1.0.0",
+  "dependencies": {
+    "discord-interactions": "^4.0.0"
+  }
+}
